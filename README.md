@@ -1,13 +1,13 @@
 # 🔐 Palo Alto Networks Coverage
 
-_Last updated: 2026-12-09 10:32 GMT_
+_Last updated: 2026-12-10 02:40 GMT_
 
 ## 📌 All PANW Mentions Today
 
 | Date | Title | Summary | Link |
 |------|--------|---------|------|
-| 2026-12-09 10:32 | [](https://technologymagazine.com/news/why-nsa-google-and-openai-are-pushing-quantum-encryption) | As AI puts current encryption at risk, Palo Alto Networks’s Scott McKinnon warns firms against rushing upgrades and urges ... | https://technologymagazine.com/news/why-nsa-google-and-openai-are-pushing-quantum-encryption |
-| 2026-12-09 10:32 | [Information Age](https://www.bing.com/news/search?q=site%3awww.information-age.com&FORM=NWBCLM) | Carla Baker, senior director, government affairs UK&I at Palo Alto Networks, analyses what the latest iteration of the UK’s National Cyber Strategy means for organisations The UK’s National Cyber ... | https://www.bing.com/news/search?q=site%3awww.information-age.com&FORM=NWBCLM |
+| 2026-12-10 02:40 | [](https://technologymagazine.com/news/why-nsa-google-and-openai-are-pushing-quantum-encryption) | As AI puts current encryption at risk, Palo Alto Networks’s Scott McKinnon warns firms against rushing upgrades and urges ... | https://technologymagazine.com/news/why-nsa-google-and-openai-are-pushing-quantum-encryption |
+| 2026-12-10 02:40 | [Information Age](https://www.bing.com/news/search?q=site%3awww.information-age.com&FORM=NWBCLM) | Carla Baker, senior director, government affairs UK&I at Palo Alto Networks, analyses what the latest iteration of the UK’s National Cyber Strategy means for organisations The UK’s National Cyber ... | https://www.bing.com/news/search?q=site%3awww.information-age.com&FORM=NWBCLM |
 
 ## 📰 National Coverage
 
@@ -17,8 +17,8 @@ _No articles found._
 
 | Date | Title | Summary | Link |
 |------|--------|---------|------|
-| 2026-12-09 10:32 | [](https://technologymagazine.com/news/why-nsa-google-and-openai-are-pushing-quantum-encryption) | As AI puts current encryption at risk, Palo Alto Networks’s Scott McKinnon warns firms against rushing upgrades and urges ... | https://technologymagazine.com/news/why-nsa-google-and-openai-are-pushing-quantum-encryption |
-| 2026-12-09 10:32 | [Information Age](https://www.bing.com/news/search?q=site%3awww.information-age.com&FORM=NWBCLM) | Carla Baker, senior director, government affairs UK&I at Palo Alto Networks, analyses what the latest iteration of the UK’s National Cyber Strategy means for organisations The UK’s National Cyber ... | https://www.bing.com/news/search?q=site%3awww.information-age.com&FORM=NWBCLM |
+| 2026-12-10 02:40 | [](https://technologymagazine.com/news/why-nsa-google-and-openai-are-pushing-quantum-encryption) | As AI puts current encryption at risk, Palo Alto Networks’s Scott McKinnon warns firms against rushing upgrades and urges ... | https://technologymagazine.com/news/why-nsa-google-and-openai-are-pushing-quantum-encryption |
+| 2026-12-10 02:40 | [Information Age](https://www.bing.com/news/search?q=site%3awww.information-age.com&FORM=NWBCLM) | Carla Baker, senior director, government affairs UK&I at Palo Alto Networks, analyses what the latest iteration of the UK’s National Cyber Strategy means for organisations The UK’s National Cyber ... | https://www.bing.com/news/search?q=site%3awww.information-age.com&FORM=NWBCLM |
 
 
 ---
